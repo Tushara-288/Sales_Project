@@ -1,0 +1,40 @@
+1️⃣ Dataset Overview :
+
+Total number of records: 100
+Total number of columns: 7
+
+Columns in dataset:
+Date, Product, Quantity, Price, Customer_ID, Region, Total_Sales
+
+Missing Values:
+No missing values were found in the dataset.
+
+
+2️⃣ Basic Statistics:
+
+
+Average Quantity Sold: 4.78
+Average Product Price: ₹25,808.51
+Average Total Sales Value: ₹123,650.48
+
+Maximum Quantity Sold: 9
+Maximum Price: ₹49,930
+Maximum Sales Transaction: ₹373,932
+
+Minimum Quantity Sold: 1
+Minimum Price: ₹1,308
+Minimum Sales Transaction: ₹6,540
+
+3️⃣ Sales Insights
+
+
+1. The total revenue generated from all sales transactions is ₹12,365,048.
+2. The best-selling product based on quantity sold is Laptop.
+3. The region with the highest sales revenue is North with ₹3,983,635.
+4. The average sales value per transaction is ₹123,650.48.
+
+4️⃣ Final sales_report.txt Structure
+
+Dataset Overview
+Basic Statistics
+Sales Insights
